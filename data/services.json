@@ -1,0 +1,86 @@
+[
+  {
+    "keyword": "Carpenter",
+    "location": "mumbai"
+  },
+  {
+    "keyword": "Carpenter",
+    "location": "thane"    
+  },
+  {
+    "keyword": "Carpenter",
+    "location": "pune"    
+  },
+  {
+    "keyword": "Plumber",
+    "location": "mumbai"
+  },
+  {
+    "keyword": "Plumber",
+    "location": "thane"
+  },  
+  {
+    "keyword": "Plumber",
+    "location": "pune"
+  },    
+  {
+    "keyword": "Electrician",
+    "location": "mumbai"
+  },
+  {
+    "keyword": "Electrician",
+    "location": "thane"
+  },
+  {
+    "keyword": "Electrician",
+    "location": "pune"
+  },
+  {
+    "keyword": "Painter",
+    "location": "mumbai"
+  },
+  {
+    "keyword": "Painter",
+    "location": "thane"
+  },
+  {
+    "keyword": "Painter",
+    "location": "pune"
+  },
+  {
+    "keyword": "AC repair",
+    "location": "mulund"
+  },
+  {
+    "keyword": "AC repair",
+    "location": "thane"
+  },
+  {
+    "keyword": "AC repair",
+    "location": "pune"
+  },
+  {
+    "keyword": "MIXER repair",
+    "location": "mumbai"
+  },
+  {
+    "keyword": "MIXER repair",
+    "location": "thane"
+  },
+  {
+    "keyword": "MIXER repair",
+    "location": "pune"
+  },
+  {
+    "keyword": "Washing machine repair",
+    "location": "mumbai"
+  },
+  {
+    "keyword": "Washing machine repair",
+    "location": "thane"
+  },
+  {
+    "keyword": "Washing machine repair",
+    "location": "pune"
+  }
+]
